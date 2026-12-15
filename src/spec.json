@@ -1,0 +1,128 @@
+{
+  "vehicle": {
+    "name": "Oracle Red Bull Racing RB20",
+    "season": 2024,
+    "driverNumber": 1
+  },
+  "coordinates": {
+    "handedness": "right-handed",
+    "units": "meters",
+    "up": "+Y",
+    "forward": "+Z",
+    "rear": "-Z",
+    "driverLeft": "+X",
+    "driverRight": "-X",
+    "origin": "Ground plane (y = 0) at wheelbase midpoint (z = 0), lateral centerline (x = 0)",
+    "note": "In Three.js right-handed Y-up with +Z forward, +X is driver-left (FL/RL) and -X is driver-right (FR/RR)."
+  },
+  "dimensions": {
+    "length": 5.55,
+    "width": 2.0,
+    "height": 0.97,
+    "wheelbase": 3.6,
+    "frontAxleZ": 1.8,
+    "rearAxleZ": -1.8,
+    "frontOverhang": 1.12,
+    "rearOverhang": 0.83,
+    "noseTipZ": 2.92,
+    "rearWingTrailingZ": -2.63,
+    "frontTrack": 1.62,
+    "rearTrack": 1.58,
+    "wheelRadius": 0.36,
+    "rimRadius": 0.229,
+    "frontTireWidth": 0.305,
+    "rearTireWidth": 0.405,
+    "rideHeight": 0.04,
+    "frontWingWidth": 2.0,
+    "rearWingWidth": 1.05,
+    "floorWidth": 1.6
+  },
+  "colors": {
+    "navyMatte": "#0D1B38",
+    "navyDeep": "#081226",
+    "yellow": "#FCD700",
+    "red": "#DC0000",
+    "carbonDark": "#14161B",
+    "carbonWeave": "#1E222B",
+    "titanium": "#A6ABB5",
+    "exhaustHeat": "#8C6D53",
+    "tireRubber": "#17181B",
+    "pirelliYellow": "#FFD200",
+    "brakeDisc": "#32353C",
+    "brakeCaliper": "#B89A52"
+  },
+  "subsystems": {
+    "chassis": {
+      "min": [-0.8, 0.04, -2.55],
+      "max": [0.8, 0.68, 2.25],
+      "explodeOffset": [0.0, 0.0, 0.0]
+    },
+    "suspension": {
+      "min": [-1.0, 0.0, -2.16],
+      "max": [1.0, 0.72, 2.16],
+      "explodeOffset": [0.0, -0.12, 0.0]
+    },
+    "powertrain": {
+      "min": [-0.58, 0.12, -2.25],
+      "max": [0.58, 0.74, -0.1],
+      "explodeOffset": [0.0, 0.42, -1.05]
+    },
+    "exteriorArmor": {
+      "min": [-1.0, 0.06, -2.63],
+      "max": [1.0, 0.97, 2.92],
+      "explodeOffset": [0.0, 0.85, 0.0]
+    },
+    "interior": {
+      "min": [-0.28, 0.14, -0.35],
+      "max": [0.28, 0.68, 1.05],
+      "explodeOffset": [0.0, 0.58, 0.2]
+    }
+  },
+  "explodeParts": {
+    "floor": [0.0, -0.38, 0.0],
+    "diffuser": [0.0, -0.32, -0.55],
+    "monocoque": [0.0, 0.0, 0.0],
+    "nose_cone": [0.0, 0.28, 1.15],
+    "front_wing": [0.0, -0.12, 1.35],
+    "sidepod_l": [0.95, 0.35, 0.0],
+    "sidepod_r": [-0.95, 0.35, 0.0],
+    "engine_cover": [0.0, 1.05, -0.2],
+    "halo": [0.0, 0.92, 0.15],
+    "rear_wing": [0.0, 0.55, -1.15],
+    "beam_wing": [0.0, 0.15, -0.95],
+    "wheel_fl": [0.85, 0.05, 0.25],
+    "wheel_fr": [-0.85, 0.05, 0.25],
+    "wheel_rl": [0.85, 0.05, -0.25],
+    "wheel_rr": [-0.85, 0.05, -0.25],
+    "suspension_fl": [0.42, 0.02, 0.12],
+    "suspension_fr": [-0.42, 0.02, 0.12],
+    "suspension_rl": [0.42, 0.02, -0.12],
+    "suspension_rr": [-0.42, 0.02, -0.12],
+    "v6_ice": [0.0, 0.48, -0.85],
+    "turbo_mguh": [0.0, 0.62, -1.15],
+    "gearbox": [0.0, 0.32, -1.45],
+    "exhaust": [0.0, 0.72, -1.25],
+    "radiator_l": [0.62, 0.28, -0.45],
+    "radiator_r": [-0.62, 0.28, -0.45],
+    "battery_es": [0.0, 0.24, -0.35],
+    "seat": [0.0, 0.55, 0.05],
+    "steering_wheel": [0.0, 0.72, 0.42],
+    "pedals": [0.0, 0.45, 0.55]
+  },
+  "pivots": {
+    "wheel_fl": [0.81, 0.36, 1.8],
+    "wheel_fr": [-0.81, 0.36, 1.8],
+    "wheel_rl": [0.79, 0.36, -1.8],
+    "wheel_rr": [-0.79, 0.36, -1.8],
+    "steer_fl": [0.72, 0.36, 1.8],
+    "steer_fr": [-0.72, 0.36, 1.8],
+    "drs_flap": [0.0, 0.84, -2.38],
+    "engine_cover": [0.0, 0.55, -0.85],
+    "nose_cone": [0.0, 0.28, 2.15],
+    "steering_wheel": [0.0, 0.53, 0.48],
+    "suspension_fl": [0.38, 0.36, 1.8],
+    "suspension_fr": [-0.38, 0.36, 1.8],
+    "suspension_rl": [0.32, 0.36, -1.8],
+    "suspension_rr": [-0.32, 0.36, -1.8]
+  }
+}
